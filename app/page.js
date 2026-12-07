@@ -5,10 +5,7 @@ const WHATSAPP =
   encodeURIComponent('Olá, Letícia! Quero fazer uma consulta 💜')
 
 // TROCAR: coloque aqui o número de pessoas que você já atendeu
-const TOTAL_ATENDIMENTOS = '000'
-
-// TROCAR: adicione feedbacks reais, no formato { texto: '...', autor: '...' }
-const FEEDBACKS = []
+const TOTAL_ATENDIMENTOS = '50'
 
 const preco = (n) => 'R$ ' + n.toFixed(2).replace('.', ',')
 
