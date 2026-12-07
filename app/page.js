@@ -50,7 +50,7 @@ const PASSOS = [
 ]
 
 const POLITICAS = [
-  ['Política de reembolso', 'TROCAR: escreva aqui as suas regras de reembolso.'],
+  ['Política de reembolso', 'TROCAR: escreva aqui as suas regras de reembolso.'Se você pagou e a tiragem ainda não foi iniciada, pode cancelar e receber o valor integral. Depois que a tiragem é entregue, não há reembolso por simples insatisfação com a interpretação, sem prejuízo dos seus direitos previstos em lei. Veja as regras completas na página de políticas.],
   ['Política de uso', 'As leituras de Baralho Cigano são uma ferramenta de autoconhecimento, reflexão e orientação. Elas apontam tendências e possibilidades de acordo com as energias do momento, e não são verdades absolutas nem previsões infalíveis. Não substituem acompanhamento médico, psicológico, jurídico ou financeiro.'],
   ['Política de privacidade', 'As informações enviadas para a consulta são usadas apenas para realizar a sua leitura. Você escolhe o que compartilhar. Não é preciso contar nada que não se sinta confortável em dividir.'],
 ]
@@ -162,6 +162,7 @@ export default function Home() {
       <section className="section alt" id="politicas">
         <div className="wrap">
           <h2>Políticas</h2>
+<p><a className="btn" href="/politicas">Ler as políticas completas</a></p>
           {POLITICAS.map(([titulo, texto]) => (
             <details key={titulo}>
               <summary>{titulo}</summary>
